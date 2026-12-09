@@ -1,0 +1,17 @@
+visibility: public
+description: CLI for scaffolding Go services, CLIs, and libraries with opinionated tooling and CI pipelines
+
+topics:
+  - cli
+  - go
+  - scaffolding
+  - generator
+  - microservices
+  - templates
+
+branch_protection:
+  required_status_checks:
+    - test
+    - lint
+    - tidy
+    - build
