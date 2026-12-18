@@ -1,4 +1,4 @@
 [tools]
 opentofu = "1.13.11"
-atmos = "1.235.0"
+atmos = "1.235.1"
 tflint = "0.64.0"
