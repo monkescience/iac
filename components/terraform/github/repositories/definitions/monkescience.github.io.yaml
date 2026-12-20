@@ -1,0 +1,8 @@
+visibility: public
+description: Showcase website for monkescience open source tools
+homepage_url: https://monkescience.github.io
+
+topics:
+  - github-pages
+  - website
+  - open-source
